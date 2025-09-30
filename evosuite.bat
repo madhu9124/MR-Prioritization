@@ -1,0 +1,1 @@
+java -jar evosuite-1.0.6.jar -class MethodCollection2 -projectCP C:\Users\p66n633\Dropbox\javaproject\MetaTest\src -Dtarget_method=C:\Users\psaha\workspace\MetaTest\add_values.xml -criterion weakmutation
